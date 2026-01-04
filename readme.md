@@ -1,0 +1,1 @@
+Following the guide on Odin Project to style a form
