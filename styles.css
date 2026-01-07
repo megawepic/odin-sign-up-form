@@ -56,20 +56,24 @@ a{
 #form-info{
     height: 100vh;
     width: 65vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .intro{
     font-size: 50px;
 }
 
-form{
+.submission{
+    box-shadow: 0 8px 10px rgba(0, 0, 0, 0.2);
+    background-color: #f9fafb;
+    padding: 20px;
+    align-items: flex-start;
     display: flex;
     flex-direction: column;
     font-size: 30px;
     gap: 20px;
-    box-shadow: 0 8px 10px rgba(0, 0, 0, 0.2);
-    background-color: #f9fafb;
-    padding: 20px;
 }
 
 input{
@@ -84,9 +88,11 @@ input{
     border: none;
     padding: 32px 48px;
     border-radius: 8px;
+    width: 300px;
     font-size: 24px;
     font-weight: bold;
     cursor: pointer;
+    margin-top: 50px;
 }
 
 input:invalid{
@@ -107,4 +113,9 @@ input:focus{
 .input-pair{
     display: flex;
     flex-direction: column;
+}
+
+.existing-account{
+    margin-top: 20px;
+    font-size: 30px;
 }
